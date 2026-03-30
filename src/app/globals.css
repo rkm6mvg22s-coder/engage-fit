@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --color-canvas: 244 246 240;
+  --color-surface: 255 255 255;
+  --color-foreground: 15 23 42;
+  --color-muted: 100 116 139;
+  --color-line: 226 232 240;
+  --color-primary: 22 163 74;
+  --color-accent: 245 158 11;
+  --color-success: 34 197 94;
+  --color-warning: 245 158 11;
+  --color-danger: 239 68 68;
+}
+
+* {
+  border-color: rgb(var(--color-line) / 1);
+}
+
+html {
+  min-height: 100%;
+  background: rgb(var(--color-canvas) / 1);
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, rgb(240 253 244 / 0.9), transparent 40%),
+    linear-gradient(180deg, rgb(var(--color-canvas) / 1) 0%, rgb(248 250 252 / 1) 100%);
+  color: rgb(var(--color-foreground) / 1);
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator,
+input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+}
+
+select,
+textarea {
+  outline: none;
+}
